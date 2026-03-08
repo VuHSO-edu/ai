@@ -1,0 +1,265 @@
+# ===========================
+# IDE và Editor
+# ===========================
+
+# JetBrains IDE (PyCharm, IntelliJ, WebStorm...)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim/Neovim
+*.swp
+*.swo
+*~
+.netrwhist
+
+# ===========================
+# Python
+# ===========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+conda-env/
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# ===========================
+# Node.js / JavaScript
+# ===========================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ===========================
+# AI / Machine Learning
+# ===========================
+
+# Model files (thường rất lớn)
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+*.mlmodel
+*.safetensors
+*.ckpt
+*.bin
+
+# Thư mục models (nếu chứa models lớn)
+models/
+saved_models/
+checkpoints/
+weights/
+
+# Datasets (thường rất lớn)
+datasets/
+data/
+*.csv
+*.parquet
+*.arrow
+*.feather
+
+# Hugging Face cache
+.huggingface/
+
+# MLflow
+mlruns/
+mlartifacts/
+
+# Weights & Biases
+wandb/
+
+# TensorBoard logs
+logs/
+tensorboard_logs/
+runs/
+
+# ===========================
+# API Keys và Secrets
+# ===========================
+
+# Environment files chứa secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+*.env
+
+# Config files có thể chứa secrets
+config.json
+secrets.json
+credentials.json
+*.pem
+*.key
+*.crt
+
+# OpenAI, Anthropic, Google API keys
+.openai
+.anthropic
+.google-credentials.json
+
+# ===========================
+# OS Generated Files
+# ===========================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Linux
+.directory
+.Trash-*
+
+# ===========================
+# Logs và Cache
+# ===========================
+
+*.log
+logs/
+*.cache
+.cache/
+tmp/
+temp/
+*.tmp
+*.temp
+
+# ===========================
+# Archives
+# ===========================
+
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ===========================
+# Misc
+# ===========================
+
+# Output files
+output/
+outputs/
+results/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Debug files
+debug/
+*.debug
+
+# Local configuration
+local.settings.json
